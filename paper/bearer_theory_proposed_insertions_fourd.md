@@ -1,0 +1,75 @@
+# Proposed Manuscript Insertions for Bearer Theory (FourD E10 evidence)
+
+*Ready-to-paste blocks drawn from the gated FourD E10/E10b/E10c results
+(FourD repo, tegmark_bridge/RESULTS.md sections 5.33-5.37, external audit
+adoption of 2026-12-05). Continues the insertion queue (A-D CCA forager,
+E-G Wittgenstein, H-J L5-DEV). Symbols follow the manuscript. No em-dashes.*
+
+---
+
+## Insertion K. Design-law correspondence, first positive cross-program evidence
+
+*Placement: extend the design-law prediction section with the FourD
+result. Wording is the audit-adopted scope: PARTIALLY CONFIRMED,
+direction positive.*
+
+> The design-law paper predicted that once structural escape is foreclosed,
+> a system's continued organization should become dependent on records the
+> system itself acquired about its particular constitution, and that such
+> records should be non-transferable. A gated computational test (FourD
+> E10c) has now produced the expected pattern in the predicted direction,
+> partially confirming it. Heterogeneous bodies (fixed random half of
+> components inverted) foreclose structural escape by construction. An
+> adaptive component acquires a body-specific record by counterfactual
+> probe. Transplanting the acquired record back into its own body restores
+> organization at mean M = 0.847; substituting a record acquired from a
+> different body collapses it to M = 0.047, an approximately 18-fold
+> separation decided purely by record-body match. Three of three body
+> instances pass the same-body restoration and wrong-body failure gates.
+> The full pre-registered developmental-identity criterion is a near miss
+> (7 of 9 per-body gate checks; the adaptive trajectory score falls short
+> on two bodies by 0.04 to 0.06), so the correspondence is recorded as
+> partially confirmed, direction positive, not confirmed.
+
+---
+
+## Insertion L. The identity carrier is a record-modulo-gauge class
+
+*Placement: bearer-identity section, as a structural qualification.*
+
+> A mechanistic finding from the same experiment qualifies what kind of
+> thing the bearer record is. The learner converged not only to the
+> literal body configuration c = s but also, on two of three bodies, to
+> its global inversion c = -s, which organized the system equally well.
+> This was not a flaw in the learner: the test substrate is centrally
+> symmetric, and in four dimensions the inversion map is itself a
+> rotation, so the inverted record assembles the reflected form and any
+> orientation-blind measure of form (a magnitude, like a Fourier
+> amplitude spectrum) cannot separate the two. On a centrally symmetric
+> substrate the bearer record therefore determines the body only up to a
+> global sign: the carrier is a record-modulo-gauge equivalence class.
+> The distinction is instrument-relative rather than arbitrary: a
+> direction-sensitive measure (the rank-3 chiral contraction, a phase
+> readout) separates the gauge mates on any substrate chosen so that the
+> reflected form is distinguishable. A bearer theory should therefore
+> state identity-preservation claims modulo the symmetry group of the
+> substrate and the orientation-sensitivity of the measuring practice.
+
+---
+
+## Insertion M. Incorporation scope: enacted experience vs counterfactual probe
+
+*Placement: methods or discussion, as an explicit scope distinction for
+incorporation claims.*
+
+> The FourD adaptation used simulator-assisted counterfactual probes: the
+> system evaluated candidate record edits by rehearsing alternative
+> trajectories rather than by living their outcomes. Results of this kind
+> support the phrase counterfactual-probe incorporation, not enacted
+> experience incorporation. For bearer-theoretic purposes the two are not
+> interchangeable: enacted incorporation additionally requires that the
+> unchosen alternatives foreclose (the agent cannot silently retain a
+> discarded record) and that the record's payoff be scored by the agent's
+> own viability rather than by an external order parameter. Reporting the
+> distinction protects the incorporation concept from deflating into mere
+> model fitting.
