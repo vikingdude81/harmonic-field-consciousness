@@ -89,4 +89,18 @@ incorporation claims.*
 > discarded record) and that the record's payoff be scored by the agent's
 > own viability rather than by an external order parameter. Reporting the
 > distinction protects the incorporation concept from deflating into mere
-> model fitting.
+> model fitting."
+
+**RESOLVED (D1, FourD RESULTS §5.45, 2026-12-05):** an enacted-incorporation
+instance now exists and passes both stated requirements. FourD D1 grew the
+bearer record from the system's own per-agent self-perception (side reads of
+its own cloud) plus eligibility traces and a consolidation threshold — no
+counterfactual probes, no privileged access. Unchosen alternatives foreclose
+by construction: committed record flips are permanent (gauge-mirror record
+scores fitness exactly 0; frozen record holds fit 0.82–0.85 for 2000 further
+steps without adaptation pressure), and the commit decision is scored by the
+agent's own orientation signal, not an external order parameter. Result:
+literal body knowledge, accuracy 1.00/0.98/1.00 under 15% perceptual noise,
+3/3 bodies. The consolidation threshold was shown load-bearing for
+permanence, not acquisition (threshold-off churn: 33,198 vs 293 record flips
+post-convergence).
