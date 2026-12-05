@@ -1,5 +1,9 @@
 # L5 Flow Report — the friction instrument sees construction order
 
+> **CORRECTION 2026-11-11 (audit).** The erasure metric in this document scored padding targets (`ignore_index=-100`, but pad = id 0; 15.4% of validation targets). On real tokens the sign flips: the grown-in arm's ΔNLL is **+0.037** for the canonical seed and **+0.052** [+0.032, +0.092] across the 15 replication seeds, DEPENDS_ON_RECORD in 15/15. The retrofit arm is +0.0006 (≤ 0.002 in every seed). **RECORD_IS_TAX, the "grown-in tax", "erasing improves performance", "permanently reshapes (1.80 ≫ 0.52)" and the G7 liability bridge are withdrawn.** Corrected reading: the grown-in record is load-bearing; the retrofit record is available but idle. Withdrawn text is struck through below, not deleted. Source: `AUDIT_NOV2026.md` §A, `audit_nov2026/l5_erasure_realtoken.json`.
+>
+> The ξ friction results in this document survive a pad-free rescoring (18 of 128 windows contained padding). Signs hold on every seed. Pad-free Δ vs M1: M3 L0 −0.415, L3 +0.324 (was +0.491); M2b L0 +0.230, L3 −0.288 (was −0.159). "M2b ≈ M1 in flow" is weaker; the inverted-mirror reading is stronger. Source: `audit_nov2026/friction_padcheck.json`.
+
 *Companion to `l5_memory_construction_order_report.md`; closes the 2×2 instrument table of §5 of the Paper #3 outline. motion-lgi commit `6d6a7e2` (`probes/l5_friction_probe.py`, `probes/results/l5_friction_results.json`, `l5_friction_raw.npz`), run 2026-10-15, 60 s CPU.*
 
 ## Question
@@ -8,7 +12,7 @@ The 1536-pair power run showed the ξ-friction instrument is **bearer-blind to t
 
 - **M1** vanilla (phase-1 baseline, no channel ever)
 - **M2b** retrofit (baseline weights + channel, fine-tuned; gate ≈ 2.7e-4, inert)
-- **M3** grown-in (fresh init + channel from step 0; gate −0.15, alive; RECORD_IS_TAX ΔNLL −0.264)
+- **M3** grown-in (fresh init + channel from step 0; gate −0.15, alive; ~~RECORD_IS_TAX ΔNLL −0.264~~ corrected: DEPENDS_ON_RECORD, real-token ΔNLL +0.037)
 
 ## Instrument
 
@@ -45,7 +49,7 @@ The 2×2 completes:
 | | token identity (state-matched) | construction order (history-bearing) |
 |---|---|---|
 | flow instrument (ξ, this run) | **null** (power run, 1536 pairs) | **seen** (p=5e-65 / 4e-16) |
-| erasure metric (ΔNLL) | n/a | seen (−0.264 CI [−0.300,−0.229]) |
+| erasure metric (ΔNLL) | n/a | seen (~~−0.264 CI [−0.300,−0.229]~~ corrected: +0.052 [+0.032, +0.092], 15 seeds, real tokens) |
 
 The bearer passes through the flow and can be detected there — but only by a probe whose contrast pair carries history. Two independent bearer instruments (record-erasure NLL, thermostat ξ-profile) now agree on the same arm ordering: M3 ≠ {M2b ≈ M1}. That agreement is the strongest evidence yet that construction order is a physical property of the weights, not an artifact of one metric.
 

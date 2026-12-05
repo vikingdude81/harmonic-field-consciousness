@@ -51,7 +51,24 @@ direction positive.*
 > The distinction is instrument-relative rather than arbitrary: a
 > direction-sensitive measure (the rank-3 chiral contraction, a phase
 > readout) separates the gauge mates on any substrate chosen so that the
-> reflected form is distinguishable. A bearer theory should therefore
+> reflected form is distinguishable. UPDATE (E11, FourD §5.41): the
+> chiral-substrate test was run and the gauge SURVIVED — with a
+> direction-sensitive instrument available (gamma ≈ ±0.9 cleanly
+> separating the mates), the inverted record still organized the
+> system just as well, because the success measure (cloud
+> concentration, a magnitude) is reflection-invariant for ANY
+> substrate. The correct qualification is therefore stronger:
+> identity-modulo-gauge is a property of the PAYOFF functional, not of
+> substrate symmetry. A bearer theory's identity claims are
+> gauge-relative exactly to the extent its own success criterion is
+> orientation-blind; forcing literal body knowledge requires an
+> orientation-defined fitness. RESOLVED (E12, FourD §5.42): the
+> orientation-defined fitness was run — with fitness = M·max(γ,0) the
+> same learner now converges to the LITERAL body (accuracy
+> 0.945–0.969 on 3/3 bodies; the inverted gauge mate scores zero
+> fitness), while competence levels are unchanged. Literal body
+> knowledge is learnable; the gauge is confirmed as a payoff property
+> and its escape is demonstrated. A bearer theory should therefore
 > state identity-preservation claims modulo the symmetry group of the
 > substrate and the orientation-sensitivity of the measuring practice.
 

@@ -1,5 +1,7 @@
 # L5 Memory Stratum — Consolidated Program Findings
 
+> **CORRECTION 2026-11-11 (audit).** The erasure metric in this document scored padding targets (`ignore_index=-100`, but pad = id 0; 15.4% of validation targets). On real tokens the sign flips: the grown-in arm's ΔNLL is **+0.037** for the canonical seed and **+0.052** [+0.032, +0.092] across the 15 replication seeds, DEPENDS_ON_RECORD in 15/15. The retrofit arm is +0.0006 (≤ 0.002 in every seed). **RECORD_IS_TAX, the "grown-in tax", "erasing improves performance", "permanently reshapes (1.80 ≫ 0.52)" and the G7 liability bridge are withdrawn.** Corrected reading: the grown-in record is load-bearing; the retrofit record is available but idle. Withdrawn text is struck through below, not deleted. Source: `AUDIT_NOV2026.md` §A, `audit_nov2026/l5_erasure_realtoken.json`.
+
 *Compiled 2026-10-15. This is the single canonical record of the L5 memory-channel program to date: the construction-order (erasure) experiment, the flow/friction replication, the cross-domain 2×2 with the motion-lgi power run, and the seed-replication status. Per-experiment detail lives in the linked reports; audit trail pointers at the end.*
 
 ## 1. The claim under test
@@ -17,11 +19,15 @@ Metric: `deltaNLL = NLL(record erased) − NLL(record present)` on clean validat
 | M1_vanilla | 0.00000 | — | — | — | independent |
 | M2a_inference_retrofit | 0.00000 | — | 0.0 | 0.0 | independent |
 | M2b_adapted_retrofit | −2.0e−8 | [−6.6e−8, +2.4e−8] | 2.7e−4 | 3.2e−5 | independent |
-| **M3_grown_in** | **−0.26375** | **[−0.300, −0.229]** | −0.1497 | 0.1997 | **RECORD_IS_TAX** |
+| ~~M3_grown_in (pad-inclusive)~~ | ~~−0.26375~~ | ~~[−0.300, −0.229]~~ | −0.1497 | 0.1997 | ~~RECORD_IS_TAX~~ withdrawn |
+| **M3_grown_in, real tokens** | **+0.0367** (15-seed: **+0.052**) | **[+0.032, +0.092]** (15-seed) | −0.1497 | 0.1997 | **DEPENDS_ON_RECORD (15/15)** |
+| M2b_adapted_retrofit, real tokens | +0.0006 (15-seed) | [−0.0002, +0.0020] | 0.014–0.071 (15-seed) | — | independent / idle |
 
 Channel attention entropy: M3 = 4.90 (uniform = 6.23) — selective reads, not diffuse.
 
-**Reading.** The grown-in arm *recruited* the channel (gate −0.15, read_norm 0.20) and became dependent on it — erasing the record changes NLL by −0.26 nats (the record is a tax: present-record NLL is *higher*, but the model's predictions are organized around the channel being there). The retrofit arm, after 10 epochs of adaptation training, **never recruited the channel at all** (gate 2.7e−4 ≈ 0). The retrofit floor at L5 is not "slightly worse use of memory" — it is *non-use*. Full report: `paper/l5_memory_construction_order_report.md`.
+**Reading.** ~~The grown-in arm *recruited* the channel (gate −0.15, read_norm 0.20) and became dependent on it — erasing the record changes NLL by −0.26 nats (the record is a tax: present-record NLL is *higher*, but the model's predictions are organized around the channel being there). The retrofit arm, after 10 epochs of adaptation training, **never recruited the channel at all** (gate 2.7e−4 ≈ 0). The retrofit floor at L5 is not "slightly worse use of memory" — it is *non-use*. Full report: `paper/l5_memory_construction_order_report.md`.~~
+
+**[Corrected 2026-11-11]** The grown-in arm recruited the channel and **depends on it**: on real tokens, erasing the record *raises* NLL by +0.037 (canonical seed) and by +0.052 on average across 15 seeds, every CI above zero. The record is load-bearing, not a tax. The retrofit arm's record is **idle**: its real-token ΔNLL is +0.0006 and never above 0.002. In the 15-seed replication its gate is open (0.014–0.071), so the precise statement is *available but unused*, not *never recruited*. Full table: `AUDIT_NOV2026.md` §A, `audit_nov2026/l5_erasure_realtoken.json`.
 
 ## 3. Experiment B — the same checkpoints under the flow/friction instrument
 
