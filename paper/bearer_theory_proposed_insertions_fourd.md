@@ -104,3 +104,57 @@ literal body knowledge, accuracy 1.00/0.98/1.00 under 15% perceptual noise,
 3/3 bodies. The consolidation threshold was shown load-bearing for
 permanence, not acquisition (threshold-off churn: 33,198 vs 293 record flips
 post-convergence).
+
+---
+
+## Insertion N. Relational identity demonstrated: acquired competence individuates the bearer, and the substrate stores it in weighted-degree placement
+
+*Placement: the identity section, as the positive counterpart to the
+record-modulo-gauge row (Insertion L); cite FourD RESULTS sections 5.60
+and 5.61. No em-dashes.*
+
+> "A bearer can be individuated by what it has become able to do. In a
+> developmental substrate-learner system, a competence acquired on one
+> body carries measurable relational identity: the trained policy
+> performs significantly better re-expressed onto the body that
+> produced it than the same policy trained to the same criterion on a
+> different body re-expressed onto the first, and this advantage is not
+> reducible to either party alone. The counterpart question, where in
+> the substrate the competence-bearing information is stored, resolves
+> at the level of placement rather than configuration: freezing the
+> learned policy and scrambling only the per-node weighted-degree
+> placement of the developed substrate (edge identities permuted,
+> adjacency and the global weight multiset held exactly) collapses the
+> competence, while degree-preserving rewiring of the same substrate
+> leaves it intact. Stored developmental information thus rides the
+> coarse placement of weight across nodes; neither edge identity, nor
+> the pooled weight values, nor the Laplacian spectrum is its carrier.
+> Scope conditions to carry with the claim: five gated substrate-learner
+> pairs in a single graph-native task class, pre-registered gate and
+> margins; the earlier interface route (sign- and spectrum-mediated
+> readout) remains bearer-inert, so relational identity here is
+> task-mediated, not interface-mediated."
+
+**EVIDENCE (FourD D10b, RESULTS section 5.60, pre-registration e4e3c7d,
+scored 764e2f6):** pre-task oracle gate certifies, before any learner
+training, that the developmental lesion flipped the optimal action
+(advantage >= 0.08) on each admitted pair; three epsilon-greedy
+learners per body; frozen evaluation. Own-body vs crossed-body
+competence: 0.4203 vs 0.3089, margin 0.1114 over locked threshold 0.08,
+every gated pair strictly positive; policy-distance control separates
+cross-body from same-body independent-learner baselines on all pairs;
+x99 replication identical.
+
+**EVIDENCE (FourD D10c, RESULTS section 5.61, pre-registration e595d05,
+scored 63de836):** zero re-development discriminator on the archived
+D10b substrates and frozen policies. Degree-preserving swap: competency
+survives, mean ratio 0.9827. Edge-exact weight scramble (adjacency and
+weight multiset held exact, placement scrambled): mean ratio 0.1158,
+collapse on 5/5 pairs. Null-rewire floor live at 0.7091. Spectral
+distance mis-ranks the damage; spectra are poor summaries of
+task-relevant substrate state.
+
+*Note for the author: this is the first computational instance of the
+relational-identity row in the paper's identity matrix; the D-series
+interface nulls (sections 5.56-5.57) must be cited alongside so the
+positive is not read as generic individuation by readout.*
