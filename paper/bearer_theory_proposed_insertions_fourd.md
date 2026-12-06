@@ -158,3 +158,36 @@ task-relevant substrate state.
 relational-identity row in the paper's identity matrix; the D-series
 interface nulls (sections 5.56-5.57) must be cited alongside so the
 positive is not read as generic individuation by readout.*
+
+---
+
+## Insertion O — Persistence under turnover: PERSISTENCE_DEGREE-LOCKED (for section 4, identity-matrix persistence row)
+
+**PROPOSED TEXT.** "The persistence row now has a computational instance:
+when the developed substrate is driven through deep, exact
+degree-preserving connectivity turnover (churn ≈ 1.1 complete
+relocations of every support edge's weight, verified by weighted-degree
+equality to 1e-9) while the bearer's policy stays frozen, learned
+task competency survives at mean ratio 0.93; under the identical swap
+mechanism and budget at the matched destroyer setting the competency
+collapses to 0.31. Persistence is therefore not a property of the edge
+list but of the degree-placement code — the same carrier D10c isolated
+as the storage format. The bearer persists through changing substrate
+conditions precisely insofar as the carrier's coarse placement is
+preserved."
+
+**EVIDENCE (FourD D11, RESULTS section 5.62, pre-registration 1ab49b8,
+scored 1c0f714):** zero re-development on archived D10b artifacts
+(five gated pairs, frozen policies). Arms: bearer developing at work
+(0.9273), turnover-only (0.9428), matched-budget placement scramble
+(0.305); reproduction gate 5/5; x99 byte-identical. Instrument limit
+registered pre-scoring: exact degree-preserving swaps churn weights over
+a stable support skeleton (support turnover saturates 0.02-0.17); the
+persistence claim is scoped to that churn regime, not wholesale node
+replacement.
+
+*Note for the author: this closes the persistence gap identified for the
+2.0 edition — D10b showed identity-at-an-instant under rewiring, D11
+shows the same competency maintained through sustained turnover, and
+both break together under placement destruction. Scope as before: five
+pairs, one task class, functional competence only.*
